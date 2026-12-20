@@ -1,0 +1,154 @@
+{
+  "version": 1,
+  "login": "azxctem",
+  "seed": "#250D04",
+  "seedFromAvatar": true,
+  "scheme": "tonalSpot",
+  "motion": true,
+  "iconFill": true,
+  "order": [
+    "hero",
+    "socials",
+    "about",
+    "stack",
+    "projects",
+    "stats",
+    "streak",
+    "wave",
+    "buttons"
+  ],
+  "hidden": [
+    "socials"
+  ],
+  "hero": {
+    "greeting": "Hey im...",
+    "name": "azxctem",
+    "subtitle": " Full-stack developer / Contributor of Luncord",
+    "typing": true,
+    "avatarShape": "cookie12",
+    "chips": [
+      {
+        "icon": "location_on",
+        "label": "Moldova"
+      },
+      {
+        "icon": "code",
+        "label": "Rust · Python · Lua"
+      },
+      {
+        "icon": "accessibility_new",
+        "label": "Friendly"
+      }
+    ]
+  },
+  "about": {
+    "title": "About me",
+    "items": [
+      {
+        "icon": "person",
+        "label": "Full-Stack Coder"
+      },
+      {
+        "icon": "code",
+        "label": "Better in frontend"
+      },
+      {
+        "icon": "brand:archlinux",
+        "label": "Using Arch-Linux"
+      },
+      {
+        "icon": "bolt",
+        "label": "Own deadline"
+      }
+    ]
+  },
+  "stack": {
+    "title": "Skills",
+    "groups": [
+      {
+        "title": "Main Program languages",
+        "items": [
+          {
+            "icon": "brand:rust",
+            "label": "Rust"
+          },
+          {
+            "icon": "brand:css",
+            "label": "CSS"
+          },
+          {
+            "icon": "brand:python",
+            "label": "Python"
+          },
+          {
+            "icon": "brand:lua",
+            "label": "Lua"
+          }
+        ]
+      },
+      {
+        "title": "1000+ hours",
+        "items": [
+          {
+            "icon": "brand:soundcloud",
+            "label": "SoundCloud"
+          },
+          {
+            "icon": "brand:steam",
+            "label": "Steam"
+          },
+          {
+            "icon": "brand:hyprland",
+            "label": "Hyprland"
+          },
+          {
+            "icon": "brand:linux",
+            "label": "Linux"
+          }
+        ]
+      }
+    ]
+  },
+  "projects": {
+    "source": "pinned",
+    "repos": [],
+    "overrides": {},
+    "empty": "No description yet.",
+    "fork": "Fork"
+  },
+  "stats": {
+    "title": "My GitHub activity...",
+    "stars": "Stars earned",
+    "contributions": "Contributions this year",
+    "repos": "Public repos",
+    "followers": "Followers",
+    "calendar": "Last 21 days",
+    "weekdays": "SMTWTFS",
+    "languages": "Languages across my repositories",
+    "showLanguages": true
+  },
+  "streak": {
+    "title": "Streak",
+    "current": "Current streak",
+    "longest": "Longest this year",
+    "days": "days"
+  },
+  "socials": {
+    "items": [
+      {
+        "icon": "brand:tiktok",
+        "url": "https://t.me/azxctem"
+      },
+      {
+        "icon": "brand:discord",
+        "url": "https://discord.com/users/1152601600557322250"
+      }
+    ],
+    "variant": "chip",
+    "fill": "tonal",
+    "card": true
+  },
+  "buttons": {
+    "items": []
+  }
+}
